@@ -1,0 +1,3 @@
+com.example.audiomfccdemo:style/AppTheme = 0x7f030000
+com.example.audiomfccdemo:string/app_name = 0x7f020000
+com.example.audiomfccdemo:color/ic_launcher_background = 0x7f010000

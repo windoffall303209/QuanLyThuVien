@@ -1,0 +1,8 @@
+AudioConfig: 16kHz mono + VAD trim + peak normalize + pre-emphasis 0.97 + MFCC20 + delta + delta-delta + exact DTW normalized
+message1 frames=134 dims=60
+message2 frames=139 dims=60
+facebook1 frames=134 dims=60
+DTW same-group score: 0.059045
+DTW different-group score: 0.736493
+DTW serializer round-trip score: 0.000000
+SELF_TEST_PASS
